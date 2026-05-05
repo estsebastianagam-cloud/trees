@@ -11,4 +11,5 @@
         <maven.compiler.target>22</maven.compiler.target>
         <exec.mainClass>com.mycompany.trees.Trees</exec.mainClass>
     </properties>
+    <name>GFG</name>
 </project>
